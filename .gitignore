@@ -102,7 +102,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -205,3 +204,4 @@ data/
 # Local Netlify folder
 .netlify
 .ruff_cache
+node_modules
